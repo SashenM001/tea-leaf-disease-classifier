@@ -204,9 +204,6 @@ The project includes comprehensive analysis with:
 
 This project is open source and available for educational purposes.
 
-## 👤 Author
-
-[Your Name]
 
 ## 🙏 Acknowledgments
 
